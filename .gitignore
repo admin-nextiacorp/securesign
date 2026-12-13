@@ -1,0 +1,41 @@
+## .NET
+bin/
+obj/
+*.user
+.vs/
+
+## Node (frontend futuro / SDK JS)
+node_modules/
+dist/
+
+## Python
+__pycache__/
+*.pyc
+.venv/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Artefactos de pruebas de integración
+src/backend/ejemplos-integracion/*.out
+src/backend/ejemplos-integracion/contrato-demo.txt
+/contrato.txt
+/firmado.txt
+src/backend/contrato_dnie.txt
+src/backend/contrato_dnie_firmado_descargado.txt
+
+## Overrides locales de docker-compose (pueden apuntar a hardware/rutas de esta máquina)
+src/backend/.env
+artifacts/
+
+## Copia temporal del .slnf con / en vez de \, generada solo dentro de CI para dotnet-CycloneDX (RUNBOOK.md 12.69)
+src/backend/SecureSign.Backend.linux.slnf
+
+## Expediente INDECOPI: se genera bajo demanda (scripts/Generar-Expediente.ps1, RUNBOOK.md 12.68) desde
+## docs/01-08 y docs/09-10 — nunca una copia estática versionada, se desactualizaría.
+/expediente-securesign/
+/expediente-securesign.zip
+
+## Build local del Firmador Local (dotnet publish, RUNBOOK.md 12.3/12.70) — se regenera bajo demanda
+src/backend/publish-firmador-local/
